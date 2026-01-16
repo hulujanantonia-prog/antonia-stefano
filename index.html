@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antonia & Stefano – Matrimonio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #faf8f5;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  padding: 70px 20px 50px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6em;
+  margin-bottom: 10px;
+}
+
+.date {
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+}
+
+.language-switch {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+}
+
+.language-switch button {
+  border: 1px solid #c9b38c;
+  background: none;
+  padding: 6px 10px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+section {
+  max-width: 750px;
+  margin: auto;
+  padding: 20px;
+}
+
+.box {
+  background: #fff;
+  padding: 30px 25px;
+  margin: 35px 0;
+  border-radius: 6px;
+}
+
+.box img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+}
+
+.map {
+  margin-top: 20px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+footer {
+  margin: 60px 0 30px;
+  color: #777;
+  font-size: 0.9em;
+}
+</style>
+</head>
+
+<body>
+
+<div class="language-switch">
+  <button onclick="setLanguage('it')">IT</button>
+  <button onclick="setLanguage('ro')">RO</button>
+</div>
+
+<header>
+  <h1>Antonia Hulujan &amp; Stefano Vitiello</h1>
+  <div class="date">01 · 07 · 2027</div>
+
+  <p class="lang it">
+    Con grande gioia vi invitiamo a condividere con noi il giorno del nostro matrimonio.
+  </p>
+  <p class="lang ro" style="display:none">
+    Cu mare bucurie vă invităm să fiți alături de noi în ziua nunții noastre.
+  </p>
+</header>
+
+<section>
+
+<div class="box">
+  <img src="https://images.unsplash.com/photo-1609607847926-da4702f01fef?auto=format&fit=crop&w=900&q=80" alt="Chiesa stilizzata">
+  <h2>💒 Cerimonia</h2>
+  <p><strong>Chiesa dei Santi Nicolò e Domenico</strong><br>Imola</p>
+
+  <p class="lang it">
+    La cerimonia religiosa si terrà presso la Chiesa dei Santi Nicolò e Domenico a Imola.
+  </p>
+  <p class="lang ro" style="display:none">
+    Ceremonia religioasă va avea loc la Biserica Sfinții Nicolò și Domenico din Imola.
+  </p>
+
+  <div class="map">
+    <iframe
+      src="https://www.google.com/maps?q=Chiesa%20dei%20Santi%20Nicol%C3%B2%20e%20Domenico%20Imola&output=embed"
+      width="100%" height="250" style="border:0;" loading="lazy"></iframe>
+  </div>
+</div>
+
+<div class="box">
+  <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=900&q=80" alt="Villa stilizzata">
+  <h2>🍽️ Ricevimento</h2>
+  <p><strong>Villa I Tramonti</strong><br>Saludecio</p>
+
+  <p class="lang it">
+    A seguire, saremo felici di festeggiare insieme a voi presso Villa I Tramonti.
+  </p>
+  <p class="lang ro" style="display:none">
+    După ceremonie, vă așteptăm să sărbătorim împreună la Villa I Tramonti.
+  </p>
+
+  <div class="map">
+    <iframe
+      src="https://www.google.com/maps?q=Villa%20I%20Tramonti%20Saludecio&output=embed"
+      width="100%" height="250" style="border:0;" loading="lazy"></iframe>
+  </div>
+</div>
+
+<div class="box">
+  <h2>👔 Abbigliamento</h2>
+  <p class="lang it">È gradito abbigliamento <strong>Black Tie</strong>.</p>
+  <p class="lang ro" style="display:none">Ținuta <strong>Black Tie</strong> este apreciată.</p>
+</div>
+
+<div class="box">
+  <h2>🚗 Parcheggio</h2>
+  <p class="lang it">Presso la location del ricevimento sarà disponibile il parcheggio.</p>
+  <p class="lang ro" style="display:none">La locația recepției va fi disponibilă parcarea.</p>
+</div>
+
+<div class="box">
+  <h2>ℹ️ Informazioni utili</h2>
+  <p class="lang it">Ulteriori dettagli organizzativi saranno indicati sull’invito.</p>
+  <p class="lang ro" style="display:none">Mai multe detalii organizatorice vor fi indicate pe invitație.</p>
+</div>
+
+</section>
+
+<footer>
+  Antonia &amp; Stefano · 01 luglio 2027
+</footer>
+
+<script>
+function setLanguage(lang) {
+  document.querySelectorAll('.lang').forEach(e => e.style.display = 'none');
+  document.querySelectorAll('.' + lang).forEach(e => e.style.display = 'block');
+}
+</script>
+
+</body>
+</html>
